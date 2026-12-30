@@ -1,0 +1,52 @@
+# ==================== 操作系统与编辑器 ====================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*~
+*.code-workspace
+
+# ==================== Office / CAD 临时文件 ====================
+~$*
+~*.tmp
+*.tmp
+*.bak
+.~lock.*
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ==================== Node（若网页用到构建工具） ====================
+node_modules/
+pnpm-lock.yaml.bak
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+.cache/
+
+# ==================== 出图 / 计算临时产物 ====================
+cad_out/
+*.log
+
+# ==================== 文档排版脚本（仅在本地生成用，不入库） ====================
+tools/docbuild/
+
+# ==================== 本地私有配置（不入库） ====================
+.env
+.env.local
+*.local
+config.local.json
